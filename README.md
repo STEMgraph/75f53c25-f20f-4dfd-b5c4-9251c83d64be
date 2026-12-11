@@ -2,7 +2,7 @@
 {
   "id": "75f53c25-f20f-4dfd-b5c4-9251c83d64be",
   "teaches": "Using SSH Config Files to Manage Connections",
-  "depends_on": ["8c79cd1f-f6bd-4930-b62c-b2970c412735"],
+  "depends_on": ["8c79cd1f-f6bd-4930-b62c-b2970c412735", "b9e0a0a7-cce1-4d14-ae1c-5f8f57472c46"],
   "author": "Stephan Bökelmann",
   "first_used": "2025-04-03",
   "keywords": ["SSH", "config", "IdentityFile", "Host alias"]
